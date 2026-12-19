@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<rect width="1200" height="1200" fill="#fff6e9"/><circle cx="850" cy="300" r="170" fill="#ff7b54"/>
+<g fill="none" stroke-width="60" stroke-linecap="round">
+<path d="M-50 560 Q150 420 350 560 T750 560 T1150 560 T1550 560" stroke="#1b4965"/>
+<path d="M-50 680 Q150 540 350 680 T750 680 T1150 680 T1550 680" stroke="#5fa8d3"/>
+<path d="M-50 800 Q150 660 350 800 T750 800 T1150 800 T1550 800" stroke="#62b6cb"/>
+<path d="M-50 920 Q150 780 350 920 T750 920 T1150 920 T1550 920" stroke="#bee9e8"/>
+<path d="M-50 1040 Q150 900 350 1040 T750 1040 T1150 1040 T1550 1040" stroke="#1b4965"/>
+<path d="M-50 1160 Q150 1020 350 1160 T750 1160 T1150 1160 T1550 1160" stroke="#5fa8d3"/></g>
+<g fill="#ffd166"><circle cx="200" cy="200" r="14"/><circle cx="330" cy="130" r="9"/><circle cx="480" cy="250" r="11"/></g>
+</svg>

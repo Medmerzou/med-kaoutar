@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<rect width="1200" height="1200" fill="#bde0fe"/><circle cx="600" cy="1250" r="600" fill="#a2d2ff"/>
+<path d="M330 420 L380 160 L540 330Z M870 420 L820 160 L660 330Z" fill="#f6a04d"/><path d="M370 380 L395 230 L490 330Z M830 380 L805 230 L710 330Z" fill="#ffc8dd"/>
+<ellipse cx="600" cy="560" rx="320" ry="290" fill="#f6a04d"/>
+<path d="M600 290 v90 M540 300 l20 80 M660 300 l-20 80" stroke="#d9772b" stroke-width="22" stroke-linecap="round"/>
+<ellipse cx="480" cy="540" rx="52" ry="64" fill="#2b2d42"/><ellipse cx="720" cy="540" rx="52" ry="64" fill="#2b2d42"/>
+<circle cx="495" cy="520" r="18" fill="#fff"/><circle cx="735" cy="520" r="18" fill="#fff"/>
+<path d="M570 640 h60 l-30 34z" fill="#ff8fab"/><path d="M600 674 q-30 50 -80 30 M600 674 q30 50 80 30" stroke="#2b2d42" stroke-width="10" fill="none" stroke-linecap="round"/>
+<g stroke="#fff" stroke-width="8" stroke-linecap="round"><path d="M420 650 l-160 -20"/><path d="M420 680 l-150 30"/><path d="M780 650 l160 -20"/><path d="M780 680 l150 30"/></g>
+<ellipse cx="420" cy="640" rx="40" ry="24" fill="#ffafcc" opacity=".6"/><ellipse cx="780" cy="640" rx="40" ry="24" fill="#ffafcc" opacity=".6"/>
+<path d="M330 1200 Q330 860 600 840 Q870 860 870 1200Z" fill="#f6a04d"/><ellipse cx="600" cy="1050" rx="150" ry="170" fill="#fde2c4"/>
+</svg>

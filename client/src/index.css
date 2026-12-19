@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Nunito", ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --color-cream: #fff7ed;
+  --color-ink: #3b2f2f;
+  --color-night: #1c1917;
+  --color-coal: #292524;
+}
+
+html, body, #root { height: 100%; }
+body {
+  @apply bg-cream text-ink dark:bg-night dark:text-stone-100 antialiased;
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+@utility card { @apply rounded-3xl bg-white/90 shadow-[0_6px_24px_-8px_rgba(120,72,40,0.25)] dark:bg-coal/90 dark:shadow-black/40; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 font-bold transition active:scale-95 disabled:opacity-50 disabled:active:scale-100 select-none; }
+@utility btn-primary { @apply btn bg-orange-400 text-white shadow-md shadow-orange-300/50 hover:bg-orange-500 dark:shadow-none; }
+@utility btn-soft { @apply btn bg-orange-100 text-orange-800 hover:bg-orange-200 dark:bg-stone-700 dark:text-stone-100 dark:hover:bg-stone-600; }
+@utility btn-ghost { @apply btn bg-transparent px-3 py-2 hover:bg-black/5 dark:hover:bg-white/10; }
+@utility icon-btn { @apply inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/80 text-lg shadow-sm transition active:scale-90 hover:bg-white dark:bg-stone-700/80 dark:hover:bg-stone-600 select-none; }
+@utility input { @apply w-full rounded-2xl border-2 border-orange-100 bg-white px-4 py-3 font-semibold outline-none focus:border-orange-300 dark:border-stone-700 dark:bg-stone-800; }
+@utility chip { @apply rounded-xl px-3 py-2 text-sm font-bold transition active:scale-95; }
+@utility chip-on { @apply chip bg-orange-400 text-white shadow; }
+@utility chip-off { @apply chip bg-orange-50 text-orange-900 hover:bg-orange-100 dark:bg-stone-800 dark:text-stone-200 dark:hover:bg-stone-700; }
+
+/* Plateau de jeu */
+.mk-board {
+  border-radius: 6px;
+  background-color: rgba(251, 146, 60, 0.08);
+  background-image: linear-gradient(rgba(194, 120, 70, 0.12) 2px, transparent 2px), linear-gradient(90deg, rgba(194, 120, 70, 0.12) 2px, transparent 2px);
+  background-size: 100px 100px;
+  box-shadow: inset 0 0 0 4px rgba(194, 120, 70, 0.35);
+}
+.dark .mk-board { background-color: rgba(255, 255, 255, 0.04); box-shadow: inset 0 0 0 4px rgba(255, 255, 255, 0.18); }
+.mk-tray { border-radius: 40px; background: rgba(194, 120, 70, 0.06); border: 4px dashed rgba(194, 120, 70, 0.2); }
+.dark .mk-tray { background: rgba(255, 255, 255, 0.03); border-color: rgba(255, 255, 255, 0.1); }
+
+@keyframes bubble-in { from { opacity: 0; transform: translateY(8px) scale(0.7); } to { opacity: 1; transform: translateY(0) scale(1); } }
+.bubble { animation: bubble-in 220ms cubic-bezier(0.2, 1.4, 0.5, 1) both; }
+@keyframes float-up { 0% { opacity: 0; transform: translateY(20px) scale(0.6); } 15% { opacity: 1; transform: translateY(0) scale(1.15); } 100% { opacity: 0; transform: translateY(-140px) scale(1); } }
+.float-emoji { animation: float-up 2.4s ease-out forwards; }
+@keyframes pulse-dot { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+.waiting-dot { animation: pulse-dot 1.2s infinite; }
+.safe-bottom { padding-bottom: max(0.5rem, env(safe-area-inset-bottom)); }
